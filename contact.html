@@ -24,11 +24,29 @@
 <a href="contact.html" class="on">contact.md</a>
 </aside>
 <main>
-<p class="meta">page</p><h1>Contact</h1><p>Replace these with your own details.</p><p><a href="mailto:you@example.com">you@example.com</a><br><a href="https://github.com/your-username">github.com/your-username</a></p>
+<p class="meta">page</p>
+<h1>Send a message</h1>
+<p>Write to me below, or use the details here.</p>
+<p class="cline">Email: <span id="mail">aisat.clapis233970@gmail.com</span> <button type="button" class="btn" id="copy">Copy</button></p>
+<p>GitHub: <a href="https://github.com/clapis-git">github.com/clapis-git</a></p>
+<form id="cf" class="cform" novalidate>
+<label for="cn">Name</label>
+<input id="cn" name="name" type="text" autocomplete="name">
+<p class="ferr" id="en" role="alert"></p>
+<label for="ce">Your email</label>
+<input id="ce" name="email" type="email" autocomplete="email">
+<p class="ferr" id="ee" role="alert"></p>
+<label for="cm">Message</label>
+<textarea id="cm" name="message" rows="6"></textarea>
+<p class="ferr" id="em" role="alert"></p>
+<button type="submit" class="btn">Send</button>
+<p class="hint" id="st" role="status"></p>
+</form>
 </main>
 </div>
 <div class="status">UTF-8</div>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="contact.js"></script>
 </body>
 </html>

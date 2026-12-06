@@ -109,3 +109,16 @@ aside a.on{border-bottom-color:var(--blue)}
 .photo.empty img{display:none}
 .photo.empty{width:274px;height:274px;display:flex;align-items:center;justify-content:center;text-align:center;font:12px var(--mono);color:var(--dim)}
 .photo.empty span{display:block}
+
+/* Contact page */
+.btn{background:none;border:1px solid var(--blue);color:var(--blue);font:13px var(--mono);padding:6px 16px;border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--blue);color:var(--bg)}
+.cline{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cform{margin-top:28px;max-width:620px;padding:22px;border:1px solid var(--line);background:var(--side);border-radius:4px}
+.cform label{display:block;font:500 13px var(--mono);margin:14px 0 6px}
+.cform label:first-child{margin-top:0}
+.cform input,.cform textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:2px;padding:10px 12px;font:15px var(--sans)}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+.cform .bad{border-color:var(--red)}
+.ferr{min-height:20px;margin:4px 0 0;color:var(--red);font-size:13px}
+.cform .btn{margin-top:14px}
