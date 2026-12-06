@@ -116,7 +116,7 @@ aside a.on{border-bottom-color:var(--blue)}
 .cform{margin-top:28px;max-width:620px;padding:22px;border:1px solid var(--line);background:var(--side);border-radius:4px}
 .cform label{display:block;font:500 13px var(--mono);margin:14px 0 6px}
 .cform label:first-child{margin-top:0}
-.cform input,.cform textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:2px;padding:10px 12px;font:15px var(--sans)}
+.cform input,.cform textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:2px;padding:10px 12px;font:15px var(--sans);resize:vertical}
 .cform input:focus,.cform textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
 .cform .bad{border-color:var(--red)}
 .ferr{min-height:20px;margin:4px 0 0;color:var(--red);font-size:13px}
