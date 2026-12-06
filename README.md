@@ -1,4 +1,4 @@
-# Journey Blog
+# Hello World-Journey
 
 A blog about my journey as a Computer Science student, from first year to my OJT. I built it for SE101 (Software Engineering 1) using plain HTML, CSS and JavaScript, with no frameworks, templates or website builders.
 

@@ -29,7 +29,7 @@
     var all = fields.map(check).every(Boolean);
     if (!all) return;
     // There is no server, so build an email and hand it to the visitor's mail app
-    var subject = "Message from " + f.name.value.trim() + " via Journey Blog";
+    var subject = "Message from " + f.name.value.trim() + " via Hello World-Journey";
     var body = f.message.value.trim() + "\n\nFrom: " + f.name.value.trim() + " (" + f.email.value.trim() + ")";
     document.getElementById("st").textContent = "Opening your email app...";
     window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
